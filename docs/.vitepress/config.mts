@@ -60,6 +60,7 @@ export default defineConfig({
         items: [
           { text: '概览', link: '/ai-notes/' },
           { text: '企业级中后台管理系统：RBAC + 动态路由 + 复杂表格的 AI Agent 工程化落地', link: '/ai-notes/enterprise-admin-rbac-ai-agent' },
+          { text: '现代 AI Agent 能力全景与工程化协作指南（面试实战版）', link: '/ai-notes/modern-ai-agent-capabilities-guide' },
         ],
       },
       {
