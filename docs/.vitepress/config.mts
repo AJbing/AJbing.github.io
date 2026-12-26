@@ -50,6 +50,7 @@ export default defineConfig({
         text: '游戏开发',
         items: [
           { text: '概览', link: '/gamedev/' },
+          { text: 'Cocos Creator 基础概念与 AI Agent MCP 对接指南', link: '/gamedev/cocos-creator-mcp-agent-guide' },
         ],
       },
       {
