@@ -44,6 +44,7 @@ export default defineConfig({
         text: '前端与可视化',
         items: [
           { text: '概览', link: '/frontend/' },
+          { text: 'Three.js 数据可视化大屏与 Web 3D 交互：白盒原型到模块化重构的 AI 辅助开发流', link: '/frontend/threejs-dataviz-ai-agent' },
         ],
       },
       {
@@ -51,12 +52,14 @@ export default defineConfig({
         items: [
           { text: '概览', link: '/gamedev/' },
           { text: 'Cocos Creator 基础概念与 AI Agent MCP 对接指南', link: '/gamedev/cocos-creator-mcp-agent-guide' },
+          { text: 'Cocos Creator 3.x 2D 休闲小游戏 MVP：状态机、对象池与 AI Agent + MCP 闭环开发实战', link: '/gamedev/cocos-mvp-ai-agent-mcp' },
         ],
       },
       {
         text: 'AI 与工具',
         items: [
           { text: '概览', link: '/ai-notes/' },
+          { text: '企业级中后台管理系统：RBAC + 动态路由 + 复杂表格的 AI Agent 工程化落地', link: '/ai-notes/enterprise-admin-rbac-ai-agent' },
         ],
       },
       {
